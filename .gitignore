@@ -1,0 +1,25 @@
+# CLion and JetBrains IDE files
+.idea/
+cmake-build-debug/
+cmake-build-release/
+*.iws
+*.iml
+*.ipr
+
+# Compiled binaries (executables)
+*.exe
+*.o
+*.obj
+prog
+academic_sim
+Multithreaded_Academic_Simulator
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Other temporary build files
+Makefile
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
